@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="website.css">
+    <script src="company.js" defer></script>
+</head>
+<body>
+    <nav class="navdesign">
+        <h2 id="titlecolor">Web Shoppin'</h2>
+        <div class="nav1">
+        <a href="index.html">HOME</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="inquiry.html">INQUIRY</a>
+        </div>
+
+        <div class="nav2">
+        <a href="login.html">LOGIN</a>
+        <a href="register.html">REGISTER</a>
+        </div>
+    </nav>
+    <form id="loginForm">
+    <div class="popup-container" style="left: 30%;">
+        <h1>Login Form</h1>
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+        <label for="loginPass">Password</label>
+        <input type="password" id="loginPass" placeholder="Enter your password" minlength="4" title="Must be minimum of 4 characters." required>
+
+        <button type="submit">Login</button>
+        <p id="loginNotif"></p>
+    </div>
+    </form>
+</body>
+</html>

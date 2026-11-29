@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="website.css">
+    <script src="company.js" defer></script>
+</head>
+<body>
+    <nav class="navdesign">
+        <h2 id="titlecolor">Web Shoppin'</h2>
+        <div class="nav1">
+        <a href="index.html">HOME</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="inquiry.html">INQUIRY</a>
+        </div>
+
+        <div class="nav2">
+        <a href="login.html">LOGIN</a>
+        <a href="register.html">REGISTER</a>
+        </div>
+    </nav>
+    <form id="registerForm">
+    <div class="popup-container" style="left: 30%;">
+        <h1>Register Form</h1>
+        <label for="registerName">Name</label>
+        <input type="text" id="registerName" minlength="4" maxlength="16" title="Must be minimum of only 4 characters" required>
+
+        <label for="registerEmail">Email</label>
+        <input type="email" id="registerEmail" required>
+
+        <label for="registerPass">Password</label>
+        <input type="password" id="registerPass" minlength="4" title="Must be a minimum of 4 characters." required>
+
+        <label for="registerConfirm">Confirm Password</label>
+        <input type="password" id="registerConfirm" minlength="4" required>
+
+        <button type="submit">Register</button>
+        <button type="reset" style="background-color: crimson; margin-left: 20px;">Clear</button>
+        <p id="registerNotif"></p>
+    </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Inquiries</title>
+    <link rel="stylesheet" href="website.css">
+    <script src="company.js" defer></script>
+</head>
+<body>
+
+    <nav class="navdesign">
+        <h2 id="titlecolor">Web Shoppin'</h2>
+
+        <div class="nav1">
+            <a href="index.html">HOME</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="inquiry.html">INQUIRY</a>
+            <a href="admin.html" id="adminLink" style="display: none">View Inquiries</a>
+        </div>
+        <div class="nav2">
+            <span id="adminWelcome"></span>
+            <button id="logoutBtn">LOGOUT</button>
+        </div>
+    </nav>
+    <div class="popup-container" id="adminContainer" style="width: 85%; margin: 40px auto; display: none;">
+        <h1>Customer Inquiries</h1>
+        <p id="totalInquiries"></p>
+
+    <div id="inquiryList"></div>
+
+    </div>
+
+</body>
+</html>

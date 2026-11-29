@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquiry</title>
+    <link rel="stylesheet" href="website.css">
+    <script src="company.js" defer></script>
+</head>
+<body>
+    <nav class="navdesign">
+        <h2 id="titlecolor">Web Shoppin'</h2>
+        <div class="nav1">
+        <a href="index.html">HOME</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="inquiry.html">INQUIRY</a>
+        <a href="admin.html" id="adminLink" style="display: none">View Inquiries</a>
+        </div>
+
+        <div class="nav2">
+        <a href="login.html" id="loginLink">LOGIN</a>
+        <a href="register.html" id="registerLink">REGISTER</a>
+        <span id="welcomeUser" style="display: none;"></span>
+        <button id="logoutBtn" style="display: none;">LOGOUT</button>
+        </div>
+    </nav>
+    <div class="popup-container" style="left: 30%;">
+    <form id="inquiryForm">
+        <h1>Inquiry Form</h1>
+            <label for="inquiryType">Inquiry Type</label>
+            <select id="inquiryType" required>
+                <option value="">Select inquiry type</option>
+                <option value="Product Inquiry">Product Inquiry</option>
+                <option value="Order Inquiry">Order Inquiry</option>
+                <option value="Payment Inquiry">Payment Inquiry</option>
+                <option value="Delivery Inquiry">Delivery Inquiry</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="inquiryMessage">Message</label>
+            <textarea id="inquiryMessage" maxlength="500" rows="5" placeholder="Write your inquiry here..." required></textarea>
+            <p id="charCounter">0 / 500 characters</p>
+
+            <button type="submit">Submit Inquiry</button>
+            <button type="reset" style="background-color: crimson; margin-left: 20px;">Clear</button>
+        <p id="inquiryNotif"></p>
+    </form>
+    </div>
+</body>
+</html>
